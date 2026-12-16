@@ -11,18 +11,42 @@ I build security tooling the way production teams do: infrastructure as code, au
 
 **Open to Security Engineer, Cloud Security, Application Security and AI Security roles.**
 
+**▶ Every project below has a live demo that runs in the browser. No install needed.**
+
 ---
 
-### 🔐 Featured projects
+### 🔐 Projects
 
-| Project | Area | What it shows |
-|---|---|---|
-| [**KubeShield Enterprise**](https://github.com/S18-01/KubeShield-Enterprise) | Cloud / Kubernetes | Hardened K8s workloads (RBAC, NetworkPolicy, seccomp), Terraform EKS design, Prometheus/Grafana, five config scanners, DevSecOps CI with Trivy and Checkov |
-| [**ZeroTrust-AuthGuard**](https://github.com/S18-01/ZeroTrust-AuthGuard) | Identity / AppSec | Keycloak SSO with OIDC + PKCE, WebAuthn/FIDO2, RBAC, and ML-based fraud and impossible-travel detection |
-| [**Adversarial Nexus**](https://github.com/S18-01/Adversarial-Nexus) | AI security / Detection | LangGraph agents that emulate MITRE ATT&CK and ATLAS techniques and test rule and ML detections, plus LLM policy evaluation |
-| [**AWS Security Pipeline**](https://github.com/S18-01/AWS-Cloud-Security-Infrastructure) | Cloud security | Event-driven detection on AWS (S3 → SQS → Lambda → DynamoDB), least-privilege IAM, encryption, dead-letter alarms, all in Terraform |
-| [**RedForge X**](https://github.com/S18-01/RedForge-X) | Vulnerability management | Correlates Trivy, Nuclei, Nessus and Nmap findings into a ranked "fix these first" list, with CISA KEV alerts and verified auto-fixes |
-| [**Portfolio**](https://github.com/S18-01/Siddharth-Portfolio) | AppSec | Strict CSP, CodeQL, gitleaks, live security-header checks, ATT&CK Navigator coverage layer |
+#### ☁️ Cloud & DevSecOps
+
+| Project | What it does | Result | |
+|---|---|---|---|
+| [**KubeShield Enterprise**](https://github.com/S18-01/KubeShield-Enterprise) | Hardened Kubernetes (RBAC, NetworkPolicy, seccomp), Terraform EKS, Prometheus/Grafana | 0 HIGH/CRITICAL in Trivy · 125 Checkov checks pass | [Live demo](https://kube-shield-enterprise.vercel.app) |
+| [**AWS Detection Pipeline**](https://github.com/S18-01/AWS-Cloud-Security-Infrastructure) | Event-driven detection on AWS: S3 → SQS → Lambda → DynamoDB, least-privilege IAM, all in Terraform | 5 AWS services · dead-letter alarms · encrypted end to end | [Live demo](https://aws-detection-pipeline.vercel.app) |
+| [**SupplyChain-Sentinel**](https://github.com/S18-01/SupplyChain-Sentinel) | Secure supply chain from commit to cluster: scanning, one release gate, keyless signing, SBOM, SLSA provenance, Kyverno | 9 gates · caught a real HIGH CVE on its first run · 0 signing keys | [Live demo](https://supplychain-sentinel-liart.vercel.app) |
+
+#### 🤖 AI / LLM security
+
+| Project | What it does | Result | |
+|---|---|---|---|
+| [**PromptDefense-Gateway**](https://github.com/S18-01/PromptDefense-Gateway) | OpenAI-compatible gateway that screens prompts and responses for injection, data leaks and unsafe tool calls | 79% of held-out injections caught · 0% false positives | [Live demo](https://promptdefense-gateway.vercel.app) |
+| [**AgentTrust-Gateway**](https://github.com/S18-01/AgentTrust-Gateway) | Control plane for AI agents: per-tool policy, approvals, hash-chained audit, AWS posture and CI scanning | 34/34 hijacked calls blocked · 0/16 normal calls blocked | [Live demo](https://agenttrust-gateway.vercel.app) |
+| [**CloudAttack-Chain**](https://github.com/S18-01/CloudAttack-Chain) | One chatbot prompt to a cloud data breach (prompt injection → IMDS → S3), then detected and fixed | 5-stage chain · 24 attack and defense tests | [Live demo](https://cloudattack-chain.vercel.app) |
+
+#### 🔎 Detection, response & vulnerability management
+
+| Project | What it does | Result | |
+|---|---|---|---|
+| [**Adversarial Nexus**](https://github.com/S18-01/Adversarial-Nexus) | Detection-engineering lab: ATT&CK/ATLAS rules plus ML anomaly detection over real-format logs, with LangGraph agents | 94.7% F1 vs 42.9% static thresholds · 0 false positives | [Live demo](https://adversarial-nexus.vercel.app) |
+| [**Cyber Incident Classification**](https://github.com/S18-01/Cyber-Incident-Classification) | ML triage on Microsoft GUIDE (real Defender XDR data): predicts true / benign / false positive | macro-F1 0.671 vs 0.219 baseline · 404K incidents | [Live demo](https://cyber-incident-classification.vercel.app) |
+| [**RedForge X**](https://github.com/S18-01/RedForge-X) | Turns Trivy, Nuclei, Nessus and Nmap output into a ranked "fix these first" list, with CISA KEV alerts and verified auto-fixes | 4 scanners correlated · KEV + EPSS prioritisation | [Live demo](https://redforge-x.vercel.app) |
+
+#### 🔐 Identity & application security
+
+| Project | What it does | Result | |
+|---|---|---|---|
+| [**ZeroTrust-AuthGuard**](https://github.com/S18-01/ZeroTrust-AuthGuard) | Keycloak SSO with OIDC + PKCE and WebAuthn/FIDO2, JWT + RBAC gateway, Isolation Forest risk engine | 25 automated tests · 7/7 live auth checks | [Live demo](https://authguard-zerotrust.vercel.app) |
+| [**Portfolio**](https://github.com/S18-01/Siddharth-Portfolio) | Strict CSP, CodeQL, gitleaks, live security-header checks, a live SSH honeypot feed | Security headers checked live | [Live demo](https://siddharth-muragundla.vercel.app) |
 
 ---
 
