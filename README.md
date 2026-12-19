@@ -4,12 +4,13 @@
 
 I build security tooling the way production teams do: infrastructure as code, automated tests, and security scanning in CI on every push. I'm also clear about what's tested in a lab and what's running live.
 
+- 🎓 M.Eng in Cybersecurity, University of Maryland, College Park (December 2026)
 - 🛡️ 2 years at Cognizant, a 7-month security internship, and ~2 years of security research
 - ☁️ Hands-on with AWS (EKS, Lambda, IAM, CloudTrail), Kubernetes hardening, and Terraform
 - 🤖 Building and testing defences for LLM applications against prompt injection and policy abuse
 - 🍯 Running a live SSH honeypot that feeds real attack data into [my portfolio](https://siddharth-muragundla.vercel.app)
 
-**Open to Security Engineer, Cloud Security, Application Security and AI Security roles.**
+**Open to full-time Security Engineer, Penetration Tester, SOC Analyst, Cloud Security, DevSecOps and AppSec roles, and open to relocation.**
 
 **▶ Every project below has a live demo that runs in the browser. No install needed.**
 
