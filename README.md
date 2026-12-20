@@ -48,9 +48,9 @@ I build security tooling the way production teams do: infrastructure as code, au
 
 | Project | What it does | Result | |
 |---|---|---|---|
-| [**TrustGate**](https://github.com/S18-01/trustgate) | Signs, attests and verifies container images from commit to pod: cosign keyless, SLSA Build L3 provenance, SBOM + Grype/VEX gate, Kyverno admission, runtime drift | 10/10 red-team attacks blocked · 2/2 clean releases allowed · release pipeline green | [Live demo](https://s18-01.github.io/trustgate/) |
-| [**SentinelPkg**](https://github.com/S18-01/sentinelpkg) | Go malicious-package detector for npm and PyPI with optional LLM triage behind guard rules the model can't override | 0.86 recall · held 6/6 vs a manipulated LLM · found and closed my own 5/7 bypass | [Live demo](https://s18-01.github.io/sentinelpkg/) |
-| [**ModelGuard**](https://github.com/S18-01/modelguard) | Scans pickle, PyTorch, NumPy, safetensors and Keras model files without loading them, then signs a manifest, emits a CycloneDX ML-BOM and gates deploys | 18/18 attacks caught · 0 false positives · denylist baseline 12/18 | [Live demo](https://s18-01.github.io/modelguard/) |
+| [**TrustGate**](https://github.com/S18-01/trustgate) | Signs, attests and verifies container images from commit to pod: cosign keyless, SLSA Build L3 provenance, SBOM + Grype/VEX gate, Kyverno admission, runtime drift | 10/10 attacks blocked · found my own gate wasn't enforcing: 63 → 1 critical/high · per-team audit→enforce rollout, 0.11 ms p99 | [Live demo](https://s18-01.github.io/trustgate/) |
+| [**SentinelPkg**](https://github.com/S18-01/sentinelpkg) | Go malicious-package detector for npm and PyPI with optional LLM triage behind guard rules the model can't override | 812 real PyPI + npm packages in CI: false positives 12 → 2 · held 6/6 vs a manipulated LLM · ~195 pkgs/s | [Live demo](https://s18-01.github.io/sentinelpkg/) |
+| [**ModelGuard**](https://github.com/S18-01/modelguard) | Scans pickle, PyTorch, NumPy, safetensors and Keras model files without loading them, then signs a manifest, emits a CycloneDX ML-BOM and gates deploys | 18/18 attacks caught · 0 false positives (denylist 12/18) · ~3,900 files/s resumable hub crawl | [Live demo](https://s18-01.github.io/modelguard/) |
 
 ### ☁️ Cloud & DevSecOps
 
