@@ -30,6 +30,7 @@ I build security tooling the way production teams do: infrastructure as code, au
 - 🛡️ 2 years at **Cognizant**, a 7-month security internship, and ~2 years of security research
 - ☁️ Hands-on with AWS (EKS, Lambda, IAM, CloudTrail), Kubernetes hardening and Terraform
 - 🤖 Building and testing defences for LLM applications against prompt injection and policy abuse
+- 🔗 Securing software and ML supply chains: SLSA provenance, Sigstore signing, admission control, malicious package and model-file detection
 - 🍯 Running a live SSH honeypot that feeds real attack data into [my portfolio](https://siddharth-muragundla.vercel.app)
 - 📜 Working toward CompTIA Security+ and AWS Certified Security – Specialty
 
@@ -42,6 +43,14 @@ I build security tooling the way production teams do: infrastructure as code, au
 ## 🔐 Projects
 
 **▶ Every project below has a live demo that runs in the browser. No install needed.**
+
+### 🔗 Software & ML supply chain security · newest
+
+| Project | What it does | Result | |
+|---|---|---|---|
+| [**TrustGate**](https://github.com/S18-01/trustgate) | Signs, attests and verifies container images from commit to pod: cosign keyless, SLSA Build L3 provenance, SBOM + Grype/VEX gate, Kyverno admission, runtime drift | 10/10 red-team attacks blocked · 2/2 clean releases allowed · release pipeline green | [Live demo](https://s18-01.github.io/trustgate/) |
+| [**SentinelPkg**](https://github.com/S18-01/sentinelpkg) | Go malicious-package detector for npm and PyPI with optional LLM triage behind guard rules the model can't override | 0.86 recall · held 6/6 vs a manipulated LLM · found and closed my own 5/7 bypass | [Live demo](https://s18-01.github.io/sentinelpkg/) |
+| [**ModelGuard**](https://github.com/S18-01/modelguard) | Scans pickle, PyTorch, NumPy, safetensors and Keras model files without loading them, then signs a manifest, emits a CycloneDX ML-BOM and gates deploys | 18/18 attacks caught · 0 false positives · denylist baseline 12/18 | [Live demo](https://s18-01.github.io/modelguard/) |
 
 ### ☁️ Cloud & DevSecOps
 
@@ -84,7 +93,7 @@ I build security tooling the way production teams do: infrastructure as code, au
   <img src="https://skillicons.dev/icons?i=postgres,sqlite,dynamodb,supabase,sklearn,git,github,vscode,nodejs&perline=10" alt="Data, ML and tools" />
 </p>
 
-**Security tooling:** Trivy · Checkov · Bandit · CodeQL · gitleaks · pip-audit · Nmap · Nessus · Nuclei · Burp Suite · Metasploit · Keycloak · Kyverno · Cosign
+**Security tooling:** Trivy · Checkov · Bandit · CodeQL · gitleaks · pip-audit · Nmap · Nessus · Nuclei · Burp Suite · Metasploit · Keycloak · Kyverno · Cosign · SLSA · Syft · Grype · OpenVEX
 **Detection & data:** MITRE ATT&CK / ATLAS · Sigma · Splunk · ELK · Prometheus · Grafana · SQL · scikit-learn
 **AI:** LangGraph · LangChain · Ollama · OpenAI API
 
